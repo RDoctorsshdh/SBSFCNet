@@ -1,0 +1,46 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and experiment outputs
+*.log
+logs/
+runs/
+outputs/
+work_dirs/
+checkpoints/
+lightning_logs/
+wandb/
+
+# Model weights and large artifacts
+backbone_weights/
+pretrain_weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Datasets and generated data
+/data/
+/dataset/
+/datasets/
+
+# Training and evaluation outputs
+/model_weights/
+/test_results/
+/fig_results/
+
+# OS files
+.DS_Store
+Thumbs.db
